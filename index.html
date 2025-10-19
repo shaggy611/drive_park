@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="format-detection" content="telephone=no">
+  <title>Drive Park</title>
+  <meta name="description" content="Drive Park" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="/styles/styles.css" />
+</head>
+
+<body>
+  <section class="hero">
+    <div class="hero__container">
+      <header class="hero__header">
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="hero__nav">
+          <ul>
+            <li><a href="#">Головна</a></li>
+            <li><a href="#services">Послуги</a></li>
+            <li><a href="#cta">Забронювати заїзд</a></li>
+            <li><a href="#feature-service">Прейскурант</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+          </ul>
+        </nav>
+        <img src="/img/hero_title.webp" alt="Drive Park" class="hero__logo-small">
+      </header>
+      <div class="hero__content">
+        <div class="hero__wrapper">
+          <img src="/img/hero_title.webp" alt="Drive Park" class="hero__logo-big">
+          <h1>ТЕРИТОРІЯ ШВИДКОСТІ<br>ТА АДРЕНАЛІНУ В КИЄВІ</h1>
+          <p>
+            Відчуйте драйв: дрифт-картинг, квадроцикли, багі, питбайки та мотошкола для дітей і дорослих. Бронюйте заїзд
+            онлайн і отримайте максимум емоцій!
+          </p>
+          <div class="hero__buttons">
+            <a href="#" class="btn btn--red">ЗАБРОНЮВАТИ ЗАЇЗД</a>
+            <a href="#" class="btn btn--dark">КОНТАКТИ</a>
+          </div>
+
+          <img src="/img/hero_moto_second.png" alt="Drive Park Mascot" class="hero__mascot">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="trust" class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <article class="trust-card trust-card--purple" aria-hidden="false">
+            <div class="trust-card__inner">
+              <h3 class="trust-title">ПРОФЕСІЙНІ ІНСТРУКТОРИ<br>ТА ПЕРЕВІРЕНА ТЕХНІКА</h3>
+              <p class="trust-text">Наші інструктори мають досвід роботи з дітьми та дорослими.</p>
+            </div>
+          </article>
+
+          <div class="trust-center" aria-hidden="true">
+            <div class="trust-center__frame">
+              <img src="/img/trust_moto.png" alt="Drive Park bike" class="trust-bike">
+            </div>
+          </div>
+
+          <article class="trust-card trust-card--red" aria-hidden="false">
+            <div class="trust-card__inner">
+              <h3 class="trust-title">1000+ ЩАСЛИВИХ ГОСТЕЙ<br>ЩОМИСЯЦЯ</h3>
+              <p class="trust-text">Довіра гостей і високі стандарти безпеки — основа DRIVE PARK.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left">
+            <div class="team-card">
+              <div class="avatars">
+                <img src="/img/about_bikers_av.png" alt="Bikers avatars" />
+              </div>
+              <h4>ПРОФЕСІЙНІ ІНСТРУКТОРИ<br>ТА ПЕРЕВІРЕНА ТЕХНІКА</h4>
+              <p>Наші інструктори мають досвід роботи з дітьми й дорослими, навчають правилам безпеки та допомагають
+                отримати максимум емоцій від кожного заїзду. Ми регулярно обслуговуємо техніку, щоб кожен ваш старт був
+                безпечним.</p>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div class="about-head">
+              <h2>Ваші вихідні<br>заслуговують на <span class="accent">більше,</span><br>ніж <span class="accent">просто
+                  відпочинок</span></h2>
+
+              <div class="about-actions">
+                <a href="#" class="btn btn--red">ЗАБРОНЮВАТИ ЗАЇЗД</a>
+                <a href="#" class="btn btn--dark">КОНТАКТИ</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-cards" aria-hidden="true">
+          <div class="map-card map-card--main">
+            <div class="map-card__logo">
+              <img src="/img/about_map_card_main.png" alt="Drive Park Logo">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="32.000000" height="32.000000" fill="none">
+                <rect id="Frame" width="32.000000" height="32.000000" x="0.000000" y="-0.000244" fill="rgb(255,255,255)"
+                  fill-opacity="0" />
+                <path id="Vector"
+                  d="M16 2.99976C13.4288 2.99976 10.9154 3.76219 8.77759 5.19065C6.63975 6.61911 4.97351 8.64943 3.98957 11.0249C3.00563 13.4003 2.74819 16.0142 3.2498 18.5359C3.75141 21.0577 4.98953 23.3741 6.80762 25.1921C8.6257 27.0102 10.9421 28.2484 13.4638 28.75C15.9856 29.2516 18.5994 28.9941 20.9749 28.0102C23.3503 27.0262 25.3807 25.36 26.8091 23.2222C28.2376 21.0843 29 18.5709 29 15.9998C28.9964 12.5531 27.6256 9.24857 25.1884 6.81139C22.7512 4.3742 19.4467 3.0034 16 2.99976ZM23.4288 19.1335C23.6195 19.2435 23.7686 19.4134 23.8529 19.6169C23.9373 19.8203 23.9521 20.0458 23.8951 20.2585C23.8381 20.4713 23.7125 20.6592 23.5378 20.7932C23.363 20.9272 23.149 20.9998 22.9288 20.9998C22.7532 21.0003 22.5806 20.9541 22.4288 20.866L17 17.7323L17 23.9998C17 24.265 16.8946 24.5193 16.7071 24.7069C16.5196 24.8944 16.2652 24.9998 16 24.9998C15.7348 24.9998 15.4804 24.8944 15.2929 24.7069C15.1054 24.5193 15 24.265 15 23.9998L15 17.7323L9.57126 20.866C9.34164 20.9983 9.06891 21.034 8.81297 20.9653C8.55704 20.8966 8.33882 20.7292 8.20626 20.4998C8.07349 20.2702 8.03736 19.9973 8.10581 19.741C8.17426 19.4848 8.34168 19.2663 8.57126 19.1335L14 15.9998L8.57126 12.866C8.34151 12.7334 8.17386 12.515 8.10517 12.2587C8.07116 12.1319 8.06247 11.9995 8.0796 11.8693C8.09673 11.7391 8.13935 11.6135 8.20501 11.4998C8.27067 11.386 8.35809 11.2863 8.46229 11.2063C8.56648 11.1263 8.68541 11.0677 8.81228 11.0337C9.0685 10.965 9.34151 11.0009 9.57126 11.1335L15 14.2673L15 7.99976C15 7.73454 15.1054 7.48019 15.2929 7.29265C15.4804 7.10511 15.7348 6.99976 16 6.99976C16.2652 6.99976 16.5196 7.10511 16.7071 7.29265C16.8946 7.48019 17 7.73454 17 7.99976L17 14.2673L22.4288 11.1335C22.6585 11.0009 22.9315 10.965 23.1877 11.0337C23.444 11.1024 23.6624 11.27 23.795 11.4998C23.9276 11.7295 23.9635 12.0025 23.8948 12.2587C23.8262 12.515 23.6585 12.7334 23.4288 12.866L18 15.9998L23.4288 19.1335Z"
+                  fill="rgb(255,0,0)" fill-opacity="0.5" fill-rule="nonzero" />
+              </svg>
+
+            </div>
+            <h5><span>ДРАЙВ,</span><br>ЩО ЗАПАЛЮЄТЬСЯ</h5>
+            <p>Ми створили локацію, де швидкість, адреналін і безпека поєднуються в одному треку.</p>
+          </div>
+
+          <div class="map-card-small--wrapper">
+            <div class="map-card map-card--small map-card--1">
+              <p>Наші інструктори стежать <span>за кожним заїздом</span>, щоб ви отримали максимум емоцій без ризиків.
+              </p>
+              <button class="ghost btn btn--dark-red">Дізнатись більше</button>
+            </div>
+
+            <div class="map-card map-card--small map-card--2">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="32.000000" height="32.000000" fill="none">
+                <rect id="Frame" width="32.000000" height="32.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)"
+                  fill-opacity="0" />
+                <path id="Vector"
+                  d="M26 5L6 5C5.46957 5 4.96086 5.21071 4.58579 5.58579C4.21071 5.96086 4 6.46957 4 7L4 14C4 20.59 7.19 24.5837 9.86625 26.7738C12.7487 29.1313 15.6163 29.9325 15.7413 29.965C15.9131 30.0118 16.0944 30.0118 16.2663 29.965C16.3913 29.9325 19.255 29.1313 22.1413 26.7738C24.81 24.5837 28 20.59 28 14L28 7C28 6.46957 27.7893 5.96086 27.4142 5.58579C27.0391 5.21071 26.5304 5 26 5ZM16 27.9525C14.2315 27.335 12.5849 26.4123 11.135 25.2262C8.22875 22.8487 6.54625 19.75 6.1125 16L16 16L16 7L26 7L26 14C26.0004 14.6683 25.9628 15.336 25.8875 16L16 16L16 27.9525Z"
+                  fill="rgb(255,0,0)" fill-opacity="0.5" fill-rule="nonzero" />
+              </svg>
+
+              <p>Безпека на трасі наш пріоритет</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="extreme" class="extreme-section">
+      <div class="container">
+        <div class="extreme-backdrop-wrapper">
+          <div class="extreme-grid">
+            <div class="extreme-intro">
+              <div class="badge">
+                <img src="/img/extreme_clients.webp" alt="Clients">
+                <p>1K+ задоволених клієнтів</p>
+                <svg viewBox="0 0 7 4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                  width="7.000000" height="4.000000" fill="none" customFrame="#000000">
+                  <path id="Vector"
+                    d="M6.86534 0.789189L3.82288 3.86433C3.78048 3.90733 3.7301 3.94145 3.67463 3.96473C3.61916 3.98802 3.55968 4 3.49962 4C3.43955 4 3.38008 3.98802 3.32461 3.96473C3.26914 3.94145 3.21876 3.90733 3.17636 3.86433L0.133899 0.789189C0.048165 0.702534 -1.27754e-09 0.585004 0 0.462456C1.27754e-09 0.339907 0.048165 0.222377 0.133899 0.135722C0.219633 0.0490668 0.335914 0.000384476 0.457161 0.000384475C0.578407 0.000384473 0.694688 0.0490668 0.780422 0.135722L3.5 2.88451L6.21958 0.135338C6.30531 0.0486826 6.42159 0 6.54284 0C6.66408 0 6.78037 0.0486826 6.8661 0.135338C6.95183 0.221993 7 0.339522 7 0.462071C7 0.58462 6.95183 0.70215 6.8661 0.788805L6.86534 0.789189Z"
+                    fill="rgb(136,136,135)" fill-rule="nonzero" />
+                </svg>
+
+              </div>
+              <h2 class="extreme-title">Від легкого заїзду до<br><span class="accent-red">СПРАВЖНЬОГО<br>ЕКСТРИМУ</span>
+              </h2>
+              <div class="extreme-lead-wrapper">
+                <p class="extreme-lead">Ми пропонуємо заїзди на будь-який смак: від спокійного катання на дитячих
+                  квадроциклах до адреналінових дрифт-батлів та професійних заїздів на питбайках. <span>DRIVE PARK — це
+                    вибір для тих, хто хоче більше, ніж просто розвагу.</span></p>
+                <div class="extreme-actions">
+                  <a href="#" class="btn btn--red">ЗАБРОНЮВАТИ ЗАЇЗД</a>
+                  <a href="#" class="btn btn--dark">КОНТАКТИ</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="extreme-cards">
+              <ul class="cards-grid" aria-hidden="false">
+                <li class="service-card">
+                  <div class="card-index">
+                    <span>[01]</span>
+                    <h4>Дрифт-картинг</h4>
+                    <p>
+                      Великі й малі карти.
+                      10 хвилин адреналіну на професійній трасі.</p>
+                  </div>
+                  <img src="/img/extreme_card_6.webp" alt="Дрифт-картинг">
+                </li>
+                <li class="service-card">
+                  <div class="card-index">
+                    <span>[02]</span>
+                    <h4>Питбайк</h4>
+                    <p>Справжня школа керування та швидкості.</p>
+                  </div>
+                  <img src="/img/extreme_card_5.webp" alt="Питбайки">
+                </li>
+                <li class="service-card">
+                  <div class="card-index">
+                    <span>[03]</span>
+                    <h4>Квадроцикли</h4>
+                    <p>Дитячі та дорослі. Безпечні траси для сімейного відпочинку.</p>
+                  </div>
+                  <img src="/img/extreme_card_4.webp" alt="Квадроцикли">
+                </li>
+                <li class="service-card">
+                  <div class="card-index">
+                    <span>[04]</span>
+                    <h4>Міні-багі</h4>
+                    <p>Компактні й швидкі. Ідеальні для катання компанією.</p>
+                  </div>
+                  <img src="/img/extreme_card_3.webp" alt="Міні-багі">
+                </li>
+                <li class="service-card">
+                  <div class="card-index">
+                    <span>[05]</span>
+                    <h4>Мотошкола</h4>
+                    <p>Індивідуальні майстер-класи та навчання для новачків.</p>
+                  </div>
+                  <img src="/img/extreme_card_2.webp" alt="Мотошкола">
+                </li>
+                <li class="service-card">
+                  <div class="card-index">
+                    <span>[06]</span>
+                    <h4>Івенти та змагання</h4>
+                    <p>Корпоративи, дні народження, дружні батли на швидкості.</p>
+                  </div>
+                  <img src="/img/extreme_card_1.webp" alt="Івенти та змагання">
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="extreme-feature">
+            <div class="feature-tag">
+              <p>[ПОСЛУГИ] [01] / Дрифт-картинг</p>
+              <img src="/img/expand-ico.png" alt="">
+            </div>
+
+            <div class="feature-media-wrapper">
+              <div class="feature-media">
+                <img src="/img/extreme_feature_bike.png" alt="Питбайки">
+              </div>
+              <div class="feature-info">
+                <div>
+                  <h3>Питбайки</h3>
+                  <p>Справжні відчуття треку на компактних спортбайках.10 хвилин адреналіну й можливість відчути себе
+                    професіоналом. <span>Ідеально для тих, хто хоче більше, ніж просто прокат.</span></p>
+                </div>
+                <div class="feature-bottom">
+                  <div class="price">550 грн</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="feature-service" class="feature-service">
+            <div class="service-panel">
+              <div class="service-tag">
+                <p>[SERVICE] [02] / Квадроцикли</p>
+                <img src="/img/expand-ico.png" alt="">
+              </div>
+
+              <div class="service-card-feature">
+                <div class="service-card-left">
+                  <div class="service-card-left-title">
+                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" width="32.000000" height="32.000000" fill="none">
+                      <rect id="Frame" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                        fill="rgb(255,255,255)" fill-opacity="0" />
+                      <path id="Vector"
+                        d="M26 5L6 5C5.46957 5 4.96086 5.21071 4.58579 5.58579C4.21071 5.96086 4 6.46957 4 7L4 14C4 20.59 7.19 24.5837 9.86625 26.7738C12.7487 29.1313 15.6163 29.9325 15.7413 29.965C15.9131 30.0118 16.0944 30.0118 16.2663 29.965C16.3913 29.9325 19.255 29.1313 22.1413 26.7738C24.81 24.5837 28 20.59 28 14L28 7C28 6.46957 27.7893 5.96086 27.4142 5.58579C27.0391 5.21071 26.5304 5 26 5ZM16 27.9525C14.2315 27.335 12.5849 26.4123 11.135 25.2262C8.22875 22.8487 6.54625 19.75 6.1125 16L16 16L16 7L26 7L26 14C26.0004 14.6683 25.9628 15.336 25.8875 16L16 16L16 27.9525Z"
+                        fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+                    </svg>
+
+                    <h4>Квадроцикли</h4>
+                  </div>
+                  <div class="service-card-left-text-wrapper">
+                    <div class="service-card-left-text">
+                      <p>Ми пропонуємо 10-хвилинні заїзди на потужних квадроциклах. Це ідеальний варіант для тих, хто
+                        хоче
+                        відчути свободу й драйв на трасі. <br><span>Ідеально для сімейного відпочинку та компанії
+                          друзів.</span>
+                      </p>
+                    </div>
+
+                    <div class="service-row">
+                      <div class="service-price">600 - 750 <span class="currency">грн</span></div>
+                      <a href="#" class="btn btn--white">ЗАБРОНЮВАТИ</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="service-card-image" aria-hidden="true">
+                  <img src="/img/extreme_service_quadro.png" alt="Квадроцикл">
+                </div>
+              </div>
+            </div>
+
+            <div class="service-panel">
+              <div class="service-tag">
+                <p>[SERVICE] [03] / Міні-багі</p>
+                <img src="/img/expand-ico.png" alt="">
+              </div>
+
+              <div class="service-card-feature">
+                <div class="service-card-left">
+                  <div class="service-card-left-title">
+                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" width="32.000000" height="32.000000" fill="none">
+                      <rect id="Frame" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                        fill="rgb(255,255,255)" fill-opacity="0" />
+                      <path id="Vector"
+                        d="M26 5L6 5C5.46957 5 4.96086 5.21071 4.58579 5.58579C4.21071 5.96086 4 6.46957 4 7L4 14C4 20.59 7.19 24.5837 9.86625 26.7738C12.7487 29.1313 15.6163 29.9325 15.7413 29.965C15.9131 30.0118 16.0944 30.0118 16.2663 29.965C16.3913 29.9325 19.255 29.1313 22.1413 26.7738C24.81 24.5837 28 20.59 28 14L28 7C28 6.46957 27.7893 5.96086 27.4142 5.58579C27.0391 5.21071 26.5304 5 26 5ZM16 27.9525C14.2315 27.335 12.5849 26.4123 11.135 25.2262C8.22875 22.8487 6.54625 19.75 6.1125 16L16 16L16 7L26 7L26 14C26.0004 14.6683 25.9628 15.336 25.8875 16L16 16L16 27.9525Z"
+                        fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+                    </svg>
+
+                    <h4>Міні-багі</h4>
+                  </div>
+                  <div class="service-card-left-text-wrapper">
+                    <div class="service-card-left-text">
+                      <p>Компактні й маневрені — створені для веселих заїздів компанією. Відчуйте себе справжнім
+                        гонщиком на трасі, але без зайвого ризику.<br><span>Ідеально для підлітків і дорослих, хто
+                          любить
+                          швидкість і змагання.</span>
+                      </p>
+                    </div>
+
+                    <div class="service-row">
+                      <div class="service-price">450 - 500 <span class="currency">грн</span></div>
+                      <a href="#" class="btn btn--white">ЗАБРОНЮВАТИ</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="service-card-image service-card-image-baggy" aria-hidden="true">
+                  <img src="/img/extreme_service_baggy.png" alt="Квадроцикл">
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="services-feature">
+          <div class="services-tag">
+            <p>[ПОСЛУГИ] [04] / Дрифт-картинг</p>
+            <img src="/img/expand-ico.png" alt="">
+          </div>
+
+          <div class="services-media-wrapper">
+            <div class="services-media">
+              <img src="/img/service_car.png" alt="Drift">
+            </div>
+            <div class="services-info">
+              <div>
+                <p class="services-info-tag">[Послуги] [01]</p>
+                <div class="services-price">600 – 650 грн</div>
+              </div>
+              <div class="services-bottom">
+                <h3>Дрифт-картинг</h3>
+                <p>Ми пропонуємо 10-хвилинні заїзди на професійних дрифт-картах. Відчуйте контроль заносу, швидкість і
+                  справжній адреналін на кожному повороті. <br><span>Ідеально для друзів, пар та командних
+                    змагань.</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-section-actions">
+            <a href="#" class="btn btn--red">ЗАБРОНЮВАТИ ЗАЇЗД</a>
+            <a href="#" class="btn btn--dark">КОНТАКТИ</a>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="services-section-cards">
+          <div class="service-panel">
+
+
+
+            <div>
+              <div class="service-tag">
+                <p>[SERVICE] [05] / Квадроцикли</p>
+                <img src="/img/expand-ico.png" alt="expand">
+              </div>
+
+              <div class="service-card-feature">
+                <div class="service-card-left">
+                  <div class="service-card-left-title">
+                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"
+                      xmlns:xlink="http://www.w3.org/1999/xlink" width="32.000000" height="32.000000" fill="none">
+                      <rect id="Frame" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                        fill="rgb(255,255,255)" fill-opacity="0" />
+                      <path id="Vector"
+                        d="M26 5L6 5C5.46957 5 4.96086 5.21071 4.58579 5.58579C4.21071 5.96086 4 6.46957 4 7L4 14C4 20.59 7.19 24.5837 9.86625 26.7738C12.7487 29.1313 15.6163 29.9325 15.7413 29.965C15.9131 30.0118 16.0944 30.0118 16.2663 29.965C16.3913 29.9325 19.255 29.1313 22.1413 26.7738C24.81 24.5837 28 20.59 28 14L28 7C28 6.46957 27.7893 5.96086 27.4142 5.58579C27.0391 5.21071 26.5304 5 26 5ZM16 27.9525C14.2315 27.335 12.5849 26.4123 11.135 25.2262C8.22875 22.8487 6.54625 19.75 6.1125 16L16 16L16 7L26 7L26 14C26.0004 14.6683 25.9628 15.336 25.8875 16L16 16L16 27.9525Z"
+                        fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+                    </svg>
+
+                    <h4>Мотошкола та майстер-класи</h4>
+                  </div>
+                  <div class="service-card-left-text-wrapper">
+                    <div class="service-card-left-text">
+                      <p>Індивідуальні заняття для дітей і дорослих.
+                      </p>
+                      <p>
+                        Постановка пози, проходження поворотів, контроль швидкості.Навчаємо безпеці та впевненості на
+                        двох
+                        колесах.
+                      </p>
+                    </div>
+
+                    <div class="service-row">
+                      <a href="#" class="btn btn--white">ДІЗНАТИСЬ ДЕТАЛІ</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-card-image" aria-hidden="true">
+              <img src="/img/service_section_card_1.jpg" alt="Квадроцикл">
+            </div>
+
+
+
+
+          </div>
+
+          <div class="service-panel">
+            <div class="service-tag">
+              <p>[SERVICE] [06] / Квадроцикли</p>
+              <img src="/img/expand-ico.png" alt="expand">
+            </div>
+
+            <div class="service-card-feature">
+              <div class="service-card-left">
+                <div class="service-card-left-title">
+                  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    width="32.000000" height="32.000000" fill="none">
+                    <rect id="Frame" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                      fill="rgb(255,255,255)" fill-opacity="0" />
+                    <path id="Vector"
+                      d="M26 5L6 5C5.46957 5 4.96086 5.21071 4.58579 5.58579C4.21071 5.96086 4 6.46957 4 7L4 14C4 20.59 7.19 24.5837 9.86625 26.7738C12.7487 29.1313 15.6163 29.9325 15.7413 29.965C15.9131 30.0118 16.0944 30.0118 16.2663 29.965C16.3913 29.9325 19.255 29.1313 22.1413 26.7738C24.81 24.5837 28 20.59 28 14L28 7C28 6.46957 27.7893 5.96086 27.4142 5.58579C27.0391 5.21071 26.5304 5 26 5ZM16 27.9525C14.2315 27.335 12.5849 26.4123 11.135 25.2262C8.22875 22.8487 6.54625 19.75 6.1125 16L16 16L16 7L26 7L26 14C26.0004 14.6683 25.9628 15.336 25.8875 16L16 16L16 27.9525Z"
+                      fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+                  </svg>
+
+                  <h4>Івенти та змагання</h4>
+                </div>
+                <div class="service-card-left-text-wrapper">
+                  <div class="service-card-left-text">
+                    <p>DRIVE PARK — ідеальне місце для корпоративів, днів народження та дружніх батлів.</p>
+                    <p>Організуємо турнір, заїзди на вибір і зону відпочинку.Тут народжуються найкращі спогади.</p>
+                  </div>
+
+                  <div class="service-row">
+                    <a href="#" class="btn btn--white">COMING SOON</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-card-image" aria-hidden="true">
+                <img src="/img/service_section_card_2.jpg" alt="Квадроцикл">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+    </section>
+
+    <section id="cta" class="cta-section">
+      <div class="container">
+        <div class="cta">
+          <div class="cta__content">
+            <h2 class="cta__title">Забронюйте свій заїзд у <span class="cta__highlight">DRIVE PARK</span><br>вже
+              сьогодні</h2>
+            <p class="cta__lead">Обирайте дрифт-картинг, квадроцикли, багі або питбайки — і створіть свої вихідні на
+              швидкості.</p>
+            <div class="cta__actions">
+              <a href="#" class="btn btn--red btn--lg">ЗАБРОНЮВАТИ ЗАЇЗД</a>
+              <a href="#" class="btn btn--dark btn--lg">КОНТАКТИ</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div id="contacts" class="footer__top">
+        <div class="footer__email">
+          <small class="footer__label">EMAIL →</small>
+          <a class="footer__email-link" href="mailto:hello@DRIVEPARK.com">hello@DRIVEPARK.com</a>
+        </div>
+
+        <div class="footer__social">
+          <small class="footer__label">SOCIAL MEDIA →</small>
+          <div class="social">
+            <a href="#" class="social__item" aria-label="instagram">
+              <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="54.000000" height="54.000000" fill="none" customFrame="#000000">
+                <path id="Vector"
+                  d="M15.9545 0C7.155 0 0 7.155 0 15.9545L0 38.0455C0 46.845 7.155 54 15.9545 54L38.0455 54C46.845 54 54 46.845 54 38.0455L54 15.9545C54 7.155 46.845 0 38.0455 0L15.9545 0ZM41.7273 9.81818C43.0773 9.81818 44.1818 10.9227 44.1818 12.2727C44.1818 13.6227 43.0773 14.7273 41.7273 14.7273C40.3773 14.7273 39.2727 13.6227 39.2727 12.2727C39.2727 10.9227 40.3773 9.81818 41.7273 9.81818ZM27 13.5C34.4495 13.5 40.5 19.5505 40.5 27C40.5 34.4495 34.4495 40.5 27 40.5C19.5505 40.5 13.5 34.4495 13.5 27C13.5 19.5505 19.5505 13.5 27 13.5ZM27 15.9545C20.9127 15.9545 15.9545 20.9127 15.9545 27C15.9545 33.0873 20.9127 38.0455 27 38.0455C33.0873 38.0455 38.0455 33.0873 38.0455 27C38.0455 20.9127 33.0873 15.9545 27 15.9545Z"
+                  fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+              </svg>
+            </a>
+
+            <a href="#" class="social__item" aria-label="whatsapp">
+              <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="54.000000" height="54.000000" fill="none">
+                <rect id="Frame" width="54.000000" height="54.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)"
+                  fill-opacity="0" />
+                <path id="Vector"
+                  d="M27.0003 2.16016C13.3038 2.16016 2.16032 13.3036 2.16032 27.0002C2.16032 31.277 3.26516 35.4825 5.36036 39.1934L2.20028 50.4686C2.0966 50.839 2.19704 51.2364 2.46488 51.5118C2.67116 51.7246 2.95196 51.8402 3.24032 51.8402C3.32672 51.8402 3.4142 51.8294 3.49952 51.8088L15.2672 48.8939C18.8604 50.8228 22.9071 51.8402 27.0003 51.8402C40.6969 51.8402 51.8403 40.6967 51.8403 27.0002C51.8403 13.3036 40.6969 2.16016 27.0003 2.16016ZM39.4959 35.7654C38.9646 37.2364 36.4158 38.5788 35.191 38.7592C34.0916 38.9201 32.7006 38.9892 31.1734 38.5097C30.2479 38.2181 29.0599 37.8315 27.5382 37.1824C21.1413 34.4543 16.9639 28.0942 16.6442 27.6741C16.3256 27.254 14.0403 24.2602 14.0403 21.1617C14.0403 18.0632 15.6873 16.5393 16.2727 15.9086C16.858 15.2778 17.5482 15.1202 17.9737 15.1202C18.3992 15.1202 18.8236 15.1256 19.1962 15.1428C19.5883 15.1623 20.1142 14.9949 20.6316 16.2239C21.1629 17.4854 22.4384 20.5839 22.5961 20.9003C22.7559 21.2157 22.8618 21.584 22.6501 22.0041C22.4384 22.4242 22.3326 22.6866 22.0129 23.0549C21.6932 23.4232 21.3433 23.8757 21.056 24.1587C20.7363 24.473 20.4048 24.8132 20.7763 25.4439C21.1478 26.0746 22.4276 28.1363 24.3241 29.806C26.7595 31.9509 28.8147 32.6162 29.4519 32.9315C30.0891 33.2469 30.4617 33.194 30.8332 32.7738C31.2048 32.3526 32.4273 30.9346 32.8518 30.305C33.2762 29.6753 33.7017 29.779 34.2871 29.9896C34.8724 30.1991 38.0077 31.7219 38.6449 32.0373C39.2821 32.3526 39.7076 32.5103 39.8674 32.7728C40.0273 33.0341 40.0273 34.2956 39.4959 35.7654Z"
+                  fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+              </svg>
+            </a>
+
+            <a href="#" class="social__item" aria-label="tiktok">
+              <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="54.000000" height="54.000000" fill="none">
+                <rect id="Frame" width="54.000000" height="54.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)"
+                  fill-opacity="0" />
+                <path id="Vector"
+                  d="M44.2803 4.32031L9.72031 4.32031C6.74275 4.32031 4.32031 6.74275 4.32031 9.72031L4.32031 44.2803C4.32031 47.2579 6.74275 49.6803 9.72031 49.6803L44.2803 49.6803C47.2579 49.6803 49.6803 47.2579 49.6803 44.2803L49.6803 9.72031C49.6803 6.74275 47.2579 4.32031 44.2803 4.32031ZM39.9668 24.1092C39.7216 24.1318 39.4732 24.147 39.2216 24.147C36.3888 24.147 33.8994 22.69 32.4511 20.4879C32.4511 26.2648 32.4511 32.8377 32.4511 32.9479C32.4511 38.0336 28.3276 42.157 23.2419 42.157C18.1562 42.157 14.0328 38.0336 14.0328 32.9479C14.0328 27.8622 18.1562 23.7387 23.2419 23.7387C23.4342 23.7387 23.6221 23.756 23.8111 23.7679L23.8111 28.306C23.6221 28.2833 23.4363 28.2488 23.2419 28.2488C20.6456 28.2488 18.5418 30.3526 18.5418 32.949C18.5418 35.5453 20.6456 37.6491 23.2419 37.6491C25.8382 37.6491 28.1311 35.6036 28.1311 33.0073C28.1311 32.9047 28.1764 11.8458 28.1764 11.8458L32.5137 11.8458C32.922 15.724 36.0529 18.7848 39.9668 19.0656L39.9668 24.1092Z"
+                  fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+              </svg>
+
+            </a>
+
+            <a href="#" class="social__item" aria-label="x">
+              <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="54.000000" height="54.000000" fill="none">
+                <rect id="Frame" width="54.000000" height="54.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)"
+                  fill-opacity="0" />
+                <path id="Vector"
+                  d="M11.8803 4.32031C7.70503 4.32031 4.32031 7.70503 4.32031 11.8803L4.32031 42.1203C4.32031 46.2956 7.70503 49.6803 11.8803 49.6803L42.1203 49.6803C46.2956 49.6803 49.6803 46.2956 49.6803 42.1203L49.6803 11.8803C49.6803 7.70503 46.2956 4.32031 42.1203 4.32031L11.8803 4.32031ZM14.1331 14.0403L22.7056 14.0403L28.7933 22.6909L36.1803 14.0403L38.8803 14.0403L30.0125 24.4227L40.9475 39.9603L32.3771 39.9603L25.3128 29.9239L16.7403 39.9603L14.0403 39.9603L24.0936 28.1921L14.1331 14.0403ZM18.2675 16.2003L33.5035 37.8003L36.8131 37.8003L21.5771 16.2003L18.2675 16.2003Z"
+                  fill="rgb(255,255,255)" fill-opacity="0.5" fill-rule="nonzero" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col">
+          <div class="quick-label">QUICK LINK →</div>
+          <div class="footer-card">
+            <div class="footer-card__head">Service</div>
+            <ul class="footer-card__list">
+              <li>Дрифт-картинг</li>
+              <li>Квадроцикли</li>
+              <li>Мотошкола</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <div class="quick-label">&nbsp;</div>
+          <div class="footer-card">
+            <div class="footer-card__head">Official</div>
+            <ul class="footer-card__list footer-card__list--center">
+              <li class="muted">VDNH</li>
+              <li class="muted">+62 123 456 789</li>
+              <li class="muted muted-light">08.00 - 16.00</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <div class="quick-label">&nbsp;</div>
+          <div class="footer-card">
+            <div class="footer-card__head">Booking</div>
+            <ul class="footer-card__list footer-card__list--right">
+              <li class="muted">See Schedule</li>
+              <li class="muted">Our Holiday</li>
+              <li class="muted muted-light"><strong>Special Promo</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="/js/script.js"></script>
+</body>
+
+</html>
